@@ -1,17 +1,17 @@
 {
   "source": "data",
-  "syncedAt": "2026-11-30T16:33:36.642Z",
-  "latest": "30.11.2026-18_24.json",
+  "syncedAt": "2026-12-01T07:31:39.307Z",
+  "latest": "01.12.2026-09_26.json",
   "map": {
     "url": "data/map-latest.json",
-    "count": 20823
+    "count": 20996
   },
   "chart": {
     "url": "data/chart-days.json",
-    "days": 151
+    "days": 152
   },
   "regions": {
     "url": "data/regions-days.json",
-    "days": 151
+    "days": 152
   }
 }
