@@ -1,10 +1,10 @@
 {
   "source": "data",
-  "syncedAt": "2026-12-23T04:53:06.399Z",
-  "latest": "23.12.2026-06_48.json",
+  "syncedAt": "2026-12-23T12:05:31.773Z",
+  "latest": "23.12.2026-13_59.json",
   "map": {
     "url": "data/map-latest.json",
-    "count": 20975
+    "count": 21183
   },
   "chart": {
     "url": "data/chart-days.json",
